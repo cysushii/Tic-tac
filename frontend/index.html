@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe - Beach Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ocean Background Animation -->
+    <div class="ocean">
+        <div class="wave"></div>
+        <div class="wave"></div>
+    </div>
+    <div class="palm-tree left">
+        <div class="palm-leaves">
+            <div class="leaf"></div><div class="leaf"></div><div class="leaf"></div>
+            <div class="leaf"></div><div class="leaf"></div><div class="leaf"></div>
+        </div>
+    </div>
+    <div class="palm-tree right">
+        <div class="palm-leaves">
+            <div class="leaf"></div><div class="leaf"></div><div class="leaf"></div>
+            <div class="leaf"></div><div class="leaf"></div><div class="leaf"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>SUNSET STRIKE</h1>
+        <div class="menu">
+            <p class="status-bar">Beach Paradise Gaming</p>
+            
+            <div class="input-group">
+                <input type="text" id="p1-name" placeholder="P1 Name" value="Surfer 1">
+                <div id="p2-container">
+                    <input type="text" id="p2-name" placeholder="P2 Name" value="Surfer 2">
+                </div>
+            </div>
+
+            <div id="difficulty-selector" class="hidden">
+                <label style="font-weight:800; color:white;">AI Difficulty:</label>
+                <select id="ai-diff">
+                    <option value="Easy">Easy (Beginner)</option>
+                    <option value="Hard" selected>Hard (Pro)</option>
+                </select>
+            </div>
+
+            <button class="btn btn-primary" id="start-btn" onclick="prepareGame('PvP')">START PLAYER VS PLAYER</button>
+            <button class="btn" id="ai-btn" onclick="prepareGame('PvAI')">START PLAYER VS AI BOT</button>
+            
+            <div id="leaderboard" class="scores-panel">
+                <p style="font-weight: 800; margin-bottom: 0.5rem;">Beach Rankings</p>
+                <div id="score-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

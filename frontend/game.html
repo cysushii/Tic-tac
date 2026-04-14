@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe - Playing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ocean Background Animation -->
+    <div class="ocean">
+        <div class="wave"></div>
+        <div class="wave"></div>
+    </div>
+    <div class="palm-tree left">
+        <div class="palm-leaves">
+            <div class="leaf"></div><div class="leaf"></div><div class="leaf"></div>
+            <div class="leaf"></div><div class="leaf"></div><div class="leaf"></div>
+        </div>
+    </div>
+    <div class="palm-tree right">
+        <div class="palm-leaves">
+            <div class="leaf"></div><div class="leaf ="></div><div class="leaf"></div>
+            <div class="leaf"></div><div class="leaf"></div><div class="leaf"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="game-screen">
+            <div id="current-status" class="status-bar">Starting...</div>
+            <div class="game-board" id="board" style="display: grid;">
+                <div class="cell" onclick="handleCell(0)"></div>
+                <div class="cell" onclick="handleCell(1)"></div>
+                <div class="cell" onclick="handleCell(2)"></div>
+                <div class="cell" onclick="handleCell(3)"></div>
+                <div class="cell" onclick="handleCell(4)"></div>
+                <div class="cell" onclick="handleCell(5)"></div>
+                <div class="cell" onclick="handleCell(6)"></div>
+                <div class="cell" onclick="handleCell(7)"></div>
+                <div class="cell" onclick="handleCell(8)"></div>
+            </div>
+            <div style="margin-top: 2rem; display: flex; gap: 1rem; justify-content: center;">
+                <button class="btn btn-accent" onclick="resetCurrentGame()">Reset Game</button>
+                <button class="btn" onclick="goHome()">Back to Home</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Trigger status fetch on load
+        window.addEventListener('load', () => {
+             if (window.location.pathname.includes('game.html')) {
+                 fetchStatus(); 
+             }
+        });
+    </script>
+</body>
+</html>
